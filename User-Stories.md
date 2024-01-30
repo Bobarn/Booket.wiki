@@ -25,9 +25,9 @@
 ## Viewing a book/album
 * Logged out and logged in users should be able to view books/albums
 * Only logged in users get the option to follow a book, others get told to sign-in.
-##Updating a book/album
+## Updating a book/album
 * Logged in users should have the ability to provide a new image for their book's cover or change the synopsis/privacy status
-##Deleting a book/album
+## Deleting a book/album
 * A logged in user should be able to burn/delete their own book and its contents.
 * This should redirect them back to their user page.
 * (Potentially add burning sound effect)
