@@ -1,1 +1,1 @@
-![PhotoBook Database Schema](https://cdn.discordapp.com/attachments/1187515837817557065/1201747689222713375/PhotoBook.png?ex=65caf1c0&is=65b87cc0&hm=1d113f0ffbc35e87429d619664259e1b1f2682be5bae9efdca240428305b43dd&)
+![PhotoBook Database Schema](https://cdn.discordapp.com/attachments/1187515837817557065/1201776999828553769/PhotoBook.png?ex=65cb0d0c&is=65b8980c&hm=771545a9a2cbf0d073763a31b6805339e5b2d9892cde54eec0f9ff03cd8ae563&)
