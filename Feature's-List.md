@@ -18,3 +18,25 @@
 * Users should be able to read the pages/posts in a book (RETIREVE/GET)
 * Users should be able to update their own pages/posts in a book they created (UPDATE/PUT)
 * Users should be able to delete/tear a page/post in their books (DELETE)
+
+# Annotations/Comments
+* Users should be able to create a comment on a post (CREATE/POST)
+* Users should be able to read the other comments on a post (RETIREVE/GET)
+* Users should be able to update their own comments (UPDATE/PUT)
+* Users should be able to delete their comments (DELETE)
+
+# Bookmarks
+* Users should be able to bookmark a book/album (CREATE/POST)
+* Users should be able to see their bookmarked albums (RETIREVE/GET)
+* Users should be able to delete/remove their bookmark (DELETE)
+
+# BONUS: Friends
+* Users would be able to add each other as friends (CREATE/POST)
+* Users would be able to remove each other as friends (DELETE)
+
+# BONUS: Chat
+* Users would be able to directly message other users (CREATE/POST)
+* Users would be able to see the messages they receive (RETRIEVE/GET)
+* Users would be able to update the messages they send (UPDATE/PUT)
+* Users would be able to delete their message to other users (DELETE)
+
