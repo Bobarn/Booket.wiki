@@ -1,6 +1,6 @@
 ![Welcome Page](https://cdn.discordapp.com/attachments/1187515837817557065/1201747296740724756/PhotoBook_1-1.png?ex=65caf162&is=65b87c62&hm=875b1d4a00484d78e2bd28a9ea3c9ee5e5dbe58a098eec19c9724720d09b783d&)
 ![Home Feed/Page](https://cdn.discordapp.com/attachments/1187515837817557065/1201747297420181504/PhotoBook_2-1.png?ex=65caf163&is=65b87c63&hm=0083d466d9064b637867384715ad5c9dffc3ec85681522d68209080829e350c8&)
-![Authors Pages](https://cdn.discordapp.com/attachments/1187515837817557065/1201747298129035265/PhotoBook_3-1.png?ex=65caf163&is=65b87c63&hm=73aedc3982cc694d14bfd21c7e5e9df5542474e97e8f4e4ae1e21fdc3fdbad94&)
+![Authors Pages](https://cdn.discordapp.com/attachments/1187515837817557065/1201776999539155004/PhotoBook-1.png?ex=65cb0d0c&is=65b8980c&hm=000b0f91b2471b74a897faa3b5645ef418760e04ccba6fa2349b8899630b48a7&)
 ![Book/Album Form](https://cdn.discordapp.com/attachments/1187515837817557065/1201747299600961567/PhotoBook_5-1.png?ex=65caf163&is=65b87c63&hm=21f37f992ffae93a1f6df12d40332a96ebe2a58697871a853d4ca23b88c117cc&)
 ![Page/Post Form](https://cdn.discordapp.com/attachments/1187515837817557065/1201747296090599494/PhotoBook-1.png?ex=65caf162&is=65b87c62&hm=237f8474d3bb6f3fff32dab6049f1e422751100725a483217aad92967a9bc473&)
 ![Book/Post View Screen](https://cdn.discordapp.com/attachments/1187515837817557065/1201747298875609149/PhotoBook_4-1.png?ex=65caf163&is=65b87c63&hm=4c91b2e9a13a4d90f59c837fa3ae6aaf3f57471cca1e9f967983f2fd2c1d1144&)
