@@ -1,0 +1,1 @@
+![PhotoBook Database Schema](https://cdn.discordapp.com/attachments/1187515837817557065/1201747689222713375/PhotoBook.png?ex=65caf1c0&is=65b87cc0&hm=1d113f0ffbc35e87429d619664259e1b1f2682be5bae9efdca240428305b43dd&)
