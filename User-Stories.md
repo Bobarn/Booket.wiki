@@ -21,7 +21,7 @@
 # Books/Albums
 ## Creating a book/album
 * For logged-in users there should be an option in the user dropdown (visible on all pages) as well as on the user's page to make a new book
-* Clicking that option should open up a new book modal on their screen that contains a form with several fields and "publish" and "cancel" buttons
+* Clicking that option should take them to the form page ```/books/new``` that contains a form with several fields and "publish" and "cancel" buttons
 * The user should then be able to create their own book by providing a cover image, a synopsis/description, privacy status, and a title.
 * Doing so should bring them to the newly created and empty book
 ## Viewing a book/album
@@ -39,7 +39,7 @@
 # Pages/Posts
 ## Creating a page/post
 * Next to your books on your ```/user/:username``` page should be a button to add a new page/post to the associated book
-* The page/post modal would then pop up with fields for an image and caption as well as "publish" and "cancel" buttons
+* The page/post modal or page (if page ```/books/:bookId/new``` would then pop up with fields for an image and caption as well as "publish" and "cancel" buttons
 * Adding a page/post should require an image and a caption/description
 ## Viewing a page/post
 * Logged out and logged in users should be able to view pages/posts by clicking the book from either a users ```/user/:username``` page or the home feed ```/home```.
@@ -47,7 +47,7 @@
 ## Updating a page/post
 * Logged in users should have the ability to change the image for a page or the text displayed when viewing the page at ```/books/:bookId/:pageId```.
 * There should be a button to edit at the top of the page.
-* Clicking the edit button should bring up the same post modal with the pages current information filled in for editing.
+* Clicking the edit button should bring up the same post modal or page with the pages current information filled in for editing.
 ## Deleting a page/post
 * Logged in users should be able to delete/tear out a page in the book by clicking a button in the corner of the page view at ```/books/:bookId/:pageId```.
 * (Potentially add tearing sound effect)
