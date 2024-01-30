@@ -20,27 +20,34 @@
 
 # Books/Albums
 ## Creating a book/album
-* A logged in-user should be able to create their own book by providing a cover image, a synopsis/description, privacy status, and a title
+* For logged-in users there should be an option in the user dropdown (visible on all pages) as well as on the user's page to make a new book
+* Clicking that option should open up a new book modal on their screen that contains a form with several fields and "publish" and "cancel" buttons
+* The user should then be able to create their own book by providing a cover image, a synopsis/description, privacy status, and a title.
 * Doing so should bring them to the newly created and empty book
 ## Viewing a book/album
-* Logged out and logged in users should be able to view books/albums
+* Logged out users should be welcomed by a welcoming page at '/home' that contains a welcome message, two tutorial books on how to get started, and a random sample book to read.
+* Once logged in, the '/home' page should become a feed of newest books laid out top to bottom. 
 * Only logged in users get the option to follow a book, others get told to sign-in.
 ## Updating a book/album
+* Logged in users should have the ability to update their book by selecting the "edit" button beside their book on their personal page at '/user/:username'
 * Logged in users should have the ability to provide a new image for their book's cover or change the synopsis/privacy status
 ## Deleting a book/album
-* A logged in user should be able to burn/delete their own book and its contents.
-* This should redirect them back to their user page.
+* A logged in user should be able to burn/delete their own book from the user page and its contents by hovering over the book and selecting the "delete" icon that would appear in the corner on hover. A modal should appear to confirm this action
+* This should keep them on the user page
 * (Potentially add burning sound effect)
 
 # Pages/Posts
 ## Creating a page/post
-* Viewing your own book should pop up an image to add a new page/post, also you should be able to click a button on a book when viewing all your books to add a page/post.
+* Next to your books on your '/user/:username' page should be a button to add a new page/post to the associated book
+* The page/post modal would then pop up with fields for an image and caption as well as "publish" and "cancel" buttons
 * Adding a page/post should require an image and a caption/description
 ## Viewing a page/post
-* Logged out and logged in users should be able to view pages/posts
+* Logged out and logged in users should be able to view pages/posts by clicking the book from either a users '/user/:username' page or the home feed '/home'.
 * Only logged in users should have the option to make an annotation/comment but anyone can view annotations/comments
 ## Updating a page/post
-* Logged in users should have the ability to change the image for a page or the text displayed
+* Logged in users should have the ability to change the image for a page or the text displayed when viewing the page at '/books/:bookId/:pageId'.
+* There should be a button to edit at the top of the page.
+* Clicking the edit button should bring up the same post modal with the pages current information filled in for editing.
 ## Deleting a page/post
-* Logged in users should be able to delete/tear out a page in the book.
+* Logged in users should be able to delete/tear out a page in the book by clicking a button in the corner of the page view at '/books/:bookId/:pageId'..
 * (Potentially add tearing sound effect)
