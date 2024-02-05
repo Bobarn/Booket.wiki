@@ -7,7 +7,7 @@
 ## Log in
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
 * The login form should take email and password.
-* Logging in should take user to their personal page.
+* Logging in should take user to the home feed.
 
 ### For both Sign Up and Log in
 - Entering invalid data should show the failed validations (marking the invalid inputs).
